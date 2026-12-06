@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-HTML</title>
+</head>
+<body>
+    <h1>Взаємодія JavaScript </h1>
+    <input type="number" id="num1" />
+    +
+    <input type="number" id="num2" />
+    <button onclick="sum()">=</button>
+    <button onclick="sub()">-</button>
+    <button onclick="mul()">*</button>
+    <button onclick="div()">/</button>
+
+    <span id="result"></span>
+
+    <script>
+        // 
+        //
+        function sum() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} + ${y} = ${x + y}`} ;
+
+             function sub() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} - ${y} = ${x - y}` ;
+        }
+
+             function mul() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} * ${y} = ${x * y}` ;
+        }
+
+         function div() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} / ${y} = ${x / y}` ;
+        }
+    </script>
+</body>
+</html>
