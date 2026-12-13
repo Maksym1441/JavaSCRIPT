@@ -122,5 +122,30 @@
             }
         }
     </script>
+    <div>
+        <button onclick="diagnostics()">Охолодження процесора</button>
+        <script>
+            function diagnostics(){
+                const t = Number(
+                    prompt('Введіь температуру процесора.')
+                );
+                if(t <= 50 ) {
+                    alert ("Охолодження не потрібно")
+                } 
+                else if (t > 50 && t <= 65 ) {
+                    alert ("Тихе охолодження")
+                }
+                else if (t > 65 && t <= 75 ) {
+                    alert ("Інтенсивне охолодження")
+                }
+                else if (t > 75 && t < 90) {
+                    alert ("Інтенсивне охолодження")
+                }
+                else if (t > 90 ) {
+                    alert (" Вимикання від живлення")
+                }
+            }
+        </script>
+    </div>
 </body>
 </html>

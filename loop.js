@@ -30,3 +30,18 @@ function create() {
     for(let i = 0; i < cnt; i++) 
     div3.innerHTML += "🍏";// \uf8ff";
 }
+
+function create2(){
+
+let input = prompt("Введіть число:");
+let number = Number(input);
+
+if (isNaN(number) || number === 0 || input.trim() ===""|| number < 1 || number> 10) {
+    alert("Будь ласка, введіть коректне число від 1 до 10.");
+} else {
+    div4.innerHTML = `<p>Таблиця множення ${number}:</p>`;
+    for (let i = 1; i <= 10; i++) {
+        div4.innerHTML += `<p>${number} x ${i} = ${number * i}</p>`;
+    }
+}
+}
